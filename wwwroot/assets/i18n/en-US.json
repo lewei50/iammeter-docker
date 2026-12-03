@@ -42,6 +42,8 @@
 "register.register":"Create account",
 "common.save":"Save",
 "common.languages":"Languages",
+"setting.instance-timezone":"Sampling and reporting time zone",
+"setting.instance-timezone-hint":"Configured by the Docker TZ environment variable.",
 "common.timezone":"Timezone",
 "home":"Home",
 "common.name":"Name",
@@ -135,6 +137,7 @@
 "common.edit":"Edit",
 "menu.extension":"Extensions",
 "menu.extension.pvoutput":"PVOutput",
+"menu.extension.datalog":"Data log & alarm",
 "bll.place-name":"Place Name",
 "extension.api-key":"API Key",
 "extension.system-id":"System Id",
@@ -148,5 +151,9 @@
 "setting.user":"User",
 "setting.db.tip":"If the database you want to connect to has not been used, please restart docker manually after the save is successful, the system will initialize the data ",
 "setting.port":"Port",
-"place.change-image":"Change display picture "
+"place.change-image":"Change display picture ",
+"common.ipaddress":"IP address",
+"datalog.add":"Add logger",
+"datalog.edit":"Edit logger"
+
 }

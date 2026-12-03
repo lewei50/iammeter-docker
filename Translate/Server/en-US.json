@@ -11,6 +11,7 @@
 "common.delete-ok":"Delete successful",
 "place.invalid-sn-exist":"SN has been added, please check.",
 "validate.username-required":"Username required.",
+"user.timezone-managed-by-docker":"Sampling and reporting use the instance time zone. Change the Docker TZ environment variable to configure it.",
 "user.invalid-lang":"Invalid language settings",
 "validate.sn-required":"SN required",
 "validate.name-required":"Name required.",

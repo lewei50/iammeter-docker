@@ -42,6 +42,8 @@
 "register.register":"创建账号",
 "common.save":"保存",
 "common.languages":"语言",
+"setting.instance-timezone":"采样和报表时区",
+"setting.instance-timezone-hint":"通过 Docker 环境变量 TZ 配置。",
 "common.timezone":"时区",
 "home":"首页",
 "common.name":"名称",

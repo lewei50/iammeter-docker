@@ -81,9 +81,24 @@
             </summary>
             <returns></returns>
         </member>
+        <member name="M:IAMMETER.Local.Web.Controllers.DatalogController.Save(IAMMETER.Local.DTO.Place.Datalog.DatalogSetDTO,System.Nullable{System.Guid})">
+            <summary>
+            Update datalog information or add a new datalog (id:00000000-0000-0000-0000-000000000000)
+            </summary>
+            <param name="id">Place Id</param>
+            <param name="dto"></param>
+            <returns></returns>
+        </member>
+        <member name="M:IAMMETER.Local.Web.Controllers.DatalogController.Delete(System.Nullable{System.Guid})">
+            <summary>
+            Delete a datalog config by id
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
         <member name="M:IAMMETER.Local.Web.Controllers.ExtensionsController.Save(IAMMETER.Local.DTO.Place.ExtensionSetDTO,System.Nullable{System.Guid})">
             <summary>
-            Update place information or add a new place (id:00000000-0000-0000-0000-000000000000)
+            Update extension information or add a new extension (id:00000000-0000-0000-0000-000000000000)
             </summary>
             <param name="id">Place Id</param>
             <param name="dto"></param>
@@ -91,7 +106,7 @@
         </member>
         <member name="M:IAMMETER.Local.Web.Controllers.ExtensionsController.Delete(System.Nullable{System.Guid})">
             <summary>
-            Delete a place by id
+            Delete an extension by id
             </summary>
             <param name="id"></param>
             <returns></returns>
@@ -262,6 +277,12 @@
             <param name="dto"></param>
             <returns></returns>
         </member>
+        <member name="M:IAMMETER.Local.Web.Controllers.SensorController.SaveDataToCSV(IAMMETER.Local.DTO.Place.UploadDataDTO)">
+            <summary>
+            如果指定目录存在的话，将数据保存到CSV文件中
+            </summary>
+            <param name="dto"></param>
+        </member>
         <member name="M:IAMMETER.Local.Web.Controllers.UserController.Login(IAMMETER.Local.DTO.User.UserLoginDTO)">
             <summary>
             User login to get token.
@@ -279,12 +300,14 @@
             <summary>
             Get user information
             </summary>
+            <remarks>TimeZoneInfoId is a legacy profile value. Use common/appinfo for the effective instance time zone.</remarks>
             <returns></returns>
         </member>
         <member name="M:IAMMETER.Local.Web.Controllers.UserController.User(IAMMETER.Local.DTO.User.UserSetDTO)">
             <summary>
             Set user information
             </summary>
+            <remarks>Omit TimeZoneInfoId or echo the stored value. To change the sampling and reporting time zone, configure Docker TZ.</remarks>
             <returns></returns>
         </member>
         <member name="M:IAMMETER.Local.Web.Controllers.UserController.Logout">
@@ -311,6 +334,11 @@
             Set system settings
             </summary>
             <returns></returns>
+        </member>
+        <member name="T:IAMMETER.Local.Web.Filters.BasicAuthAttribute">
+            <summary>
+            Simple Basic Authentication filter to protect lightweight admin utilities.
+            </summary>
         </member>
         <member name="M:IAMMETER.Local.Web.Startup.ConfigueMyService(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
             <summary>

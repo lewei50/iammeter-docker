@@ -42,6 +42,8 @@
 "register.register":"Create account",
 "common.save":"Save",
 "common.languages":"Languages",
+"setting.instance-timezone":"Sampling and reporting time zone",
+"setting.instance-timezone-hint":"Configured by the Docker TZ environment variable.",
 "common.timezone":"Timezone",
 "home":"Home",
 "common.name":"Name",
