@@ -1,5 +1,5 @@
 
-FROM mcr.microsoft.com/dotnet/aspnet:7.0
+FROM mcr.microsoft.com/dotnet/aspnet:10.0
 
 
 WORKDIR /app

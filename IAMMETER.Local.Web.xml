@@ -300,12 +300,14 @@
             <summary>
             Get user information
             </summary>
+            <remarks>TimeZoneInfoId is a legacy profile value. Use common/appinfo for the effective instance time zone.</remarks>
             <returns></returns>
         </member>
         <member name="M:IAMMETER.Local.Web.Controllers.UserController.User(IAMMETER.Local.DTO.User.UserSetDTO)">
             <summary>
             Set user information
             </summary>
+            <remarks>Omit TimeZoneInfoId or echo the stored value. To change the sampling and reporting time zone, configure Docker TZ.</remarks>
             <returns></returns>
         </member>
         <member name="M:IAMMETER.Local.Web.Controllers.UserController.Logout">
@@ -332,6 +334,11 @@
             Set system settings
             </summary>
             <returns></returns>
+        </member>
+        <member name="T:IAMMETER.Local.Web.Filters.BasicAuthAttribute">
+            <summary>
+            Simple Basic Authentication filter to protect lightweight admin utilities.
+            </summary>
         </member>
         <member name="M:IAMMETER.Local.Web.Startup.ConfigueMyService(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
             <summary>
