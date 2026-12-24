@@ -50,11 +50,6 @@
             </summary>
             <param name="c"></param>
         </member>
-        <member name="T:IAMMETER.Local.Web.SiteUserValidateMidleware">
-            <summary>
-            对于需要的api自动校验token，并将用户信息放置到httpcontext.items
-            </summary>
-        </member>
         <member name="M:IAMMETER.Local.Web.ConfigureSwaggerOptions.#ctor(Microsoft.AspNetCore.Mvc.ApiExplorer.IApiVersionDescriptionProvider)">
             <summary>
             Initializes a new instance of the <see cref="T:IAMMETER.Local.Web.ConfigureSwaggerOptions"/> class.
@@ -75,7 +70,7 @@
             </summary>
             <returns></returns>
         </member>
-        <member name="M:IAMMETER.Local.Web.Controllers.CommonController.AppInfo">
+        <member name="M:IAMMETER.Local.Web.Controllers.CommonController.AppInfo(IAMMETER.Local.Web.DatabaseSettings,System.Nullable{System.Guid})">
             <summary>
             Get application configuration information
             </summary>
@@ -329,11 +324,8 @@
             </summary>
             <returns></returns>
         </member>
-        <member name="M:IAMMETER.Local.Web.Controllers.UserController.Setting(IAMMETER.Local.DTO.SettingDTO)">
-            <summary>
-            Set system settings
-            </summary>
-            <returns></returns>
+        <member name="M:IAMMETER.Local.Web.Controllers.UserController.Setting(IAMMETER.Local.DTO.SaveSettingDTO,Microsoft.Extensions.Hosting.IHostApplicationLifetime)">
+            <summary>Validate changes and restart the host after sending the response.</summary>
         </member>
         <member name="T:IAMMETER.Local.Web.Filters.BasicAuthAttribute">
             <summary>
@@ -345,12 +337,6 @@
             自定义的service
             </summary>
             <param name="services"></param>
-        </member>
-        <member name="M:IAMMETER.Local.Web.Startup.UpdateDatabase(Microsoft.AspNetCore.Builder.IApplicationBuilder)">
-            <summary>
-            自动更新数据库
-            </summary>
-            <param name="app"></param>
         </member>
         <member name="M:IAMMETER.Local.Web.Tasks.Jobs.PVOutPutJob.Execute(Quartz.IJobExecutionContext)">
             <summary>

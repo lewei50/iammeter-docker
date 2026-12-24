@@ -148,7 +148,16 @@
 "setting.server":"Server",
 "setting.database":"Database",
 "setting.user":"User",
-"setting.db.tip":"If the database you want to connect to has not been used, please restart docker manually after the save is successful, the system will initialize the data ",
+"setting.db.tip":"Changing the configuration briefly interrupts service while it restarts. Sign in again with an account from the target database. Historical data is not transferred.",
+"setting.db.apply":"Save and restart service",
+"setting.db.saving":"Validating and saving…",
+"setting.db.wait":"Restarting the service. You will be redirected to sign in when it is ready.",
+"setting.db.ready":"Database settings applied. Please sign in again.",
+"setting.db.rolled-back":"Switch failed. The previous database has been restored. Sign in with your previous account.",
+"setting.db.timeout":"Unable to confirm the restart. Check again or refresh the page and sign in to verify your database settings.",
+"setting.db.retry":"Check again",
+"setting.db.password":"Re-enter the database password to save MySQL settings.",
+"user.logout.unconfirmed":"Signed out locally. Could not confirm server logout.",
 "setting.port":"Port",
 "place.change-image":"Change display picture "
 }
