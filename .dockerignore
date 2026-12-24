@@ -1,0 +1,12 @@
+.git
+.github
+.gitignore
+**/.DS_Store
+data
+datalogger
+Logs
+logs
+*.Development.json
+*.pdb
+*.user
+dockerReadme.txt

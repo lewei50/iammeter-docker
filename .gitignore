@@ -2,3 +2,4 @@
 /Logs/*
 appsettings.Development.json
 config.Development.json
+.DS_Store

@@ -5,6 +5,8 @@
 "validate.invalid-confirm-password":"两次密码不一致",
 "validate.invalid-new-password":"新密码不符合要求",
 "validate.invalid-old-password":"旧密码输入错误",
+"setting.read-failed":"无法读取数据库设置，请检查 data/config.json。",
+"setting.save-failed":"设置未更改，请检查数据库参数、密码、连接和配置文件权限。",
 "common.save-ok":"保存成功",
 "common.invalid-id":"错误的标识Id",
 "common.add-ok":"添加成功",

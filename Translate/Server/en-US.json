@@ -5,6 +5,8 @@
 "validate.invalid-confirm-password":"Invalid password",
 "validate.invalid-new-password":"Invalid new password",
 "validate.invalid-old-password":"invalid old password",
+"setting.read-failed":"Cannot read database settings. Check data/config.json.",
+"setting.save-failed":"Settings unchanged. Check database parameters, credentials, connectivity and file permissions.",
 "common.save-ok":"Save successful.",
 "common.invalid-id":"Invalid id.",
 "common.add-ok":"Add successful",
