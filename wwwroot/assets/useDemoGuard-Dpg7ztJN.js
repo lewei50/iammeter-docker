@@ -1,0 +1,1 @@
+import{s as t,u}from"./vue-core-7ighprUw.js";import{u as n,b as a}from"./index-dt7ppnjt.js";function c(){const{isDemo:e}=t(n()),{t:s}=u(),o=a();function r(){return e.value?(o.warning(s("auth.demoBlocked")),!0):!1}return{isDemo:e,blockDemoWrite:r}}export{c as u};

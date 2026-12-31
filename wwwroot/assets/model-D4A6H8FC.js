@@ -1,0 +1,1 @@
+const t={dy:"V",dl:"A",gl:"W",ydl:"kWh",kdl:"kWh",pl:"Hz",glys:""},n=Object.keys(t);function c(a,e){return e&&a.some(({data:s})=>s.some(l=>l&&l.length>5))?n:n.slice(0,5)}function u(a){return a.flatMap(e=>e.typeId===3?(e.subs??[]).map((s,l)=>({value:s.id,label:e.name+" · "+("ABC"[l]??l+1)+" · "+s.name})):[{value:e.id,label:e.name}])}export{u as c,n as m,c as s,t as u};

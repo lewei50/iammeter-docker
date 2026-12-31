@@ -42,7 +42,6 @@ jobs:
         echo IMAGE_ID=$DOCKER_REG
         echo VERSION=$VERSION
         
-        #docker login --username yourname --password 123
         echo "${{ secrets.PASSWORD }}" | docker login $REG -u "${{ secrets.USERNAME }}" --password-stdin
         #docker tag image $DOCKER_REG:$VERSION
         #docker push $DOCKER_REG:$VERSION

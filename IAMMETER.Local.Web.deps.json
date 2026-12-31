@@ -6,7 +6,7 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "IAMMETER.Local.Web/1.0.0": {
+      "IAMMETER.Local.Web/2.6.0": {
         "dependencies": {
           "AutoMapper": "12.0.1",
           "AutoMapper.Extensions.Microsoft.DependencyInjection": "12.0.0",
@@ -1009,7 +1009,7 @@
     }
   },
   "libraries": {
-    "IAMMETER.Local.Web/1.0.0": {
+    "IAMMETER.Local.Web/2.6.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
