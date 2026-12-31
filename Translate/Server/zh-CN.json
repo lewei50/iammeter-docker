@@ -1,4 +1,5 @@
 {
+"security.try-later":"尝试次数过多，请稍后重试。",
 "key":"zh-CN",
 "validate.invalid-password":"错误的用户名密码",
 "validate.invalid-token":"无效的token",

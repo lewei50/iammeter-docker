@@ -1,7 +1,6 @@
 {
-  "DBType": "Sqlite", // MySQL or Sqlite
+  "DBType": "Sqlite",
   "ConnectionStrings": {
-    "SqlLiteConnectionString": "Data Source=data/data.db",
-    "MySqlConnectionString": "server=localhost;database=iammeterlocal;user=dbuser;password=123456"
+    "SqlLiteConnectionString": "Data Source=data/data.db"
   }
 }

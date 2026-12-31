@@ -197,20 +197,22 @@
             <param name="id">Place id</param>
             <returns></returns>
         </member>
-        <member name="M:IAMMETER.Local.Web.Controllers.PlaceController.PowerLine(System.Nullable{System.Guid},System.Nullable{System.DateTime})">
+        <member name="M:IAMMETER.Local.Web.Controllers.PlaceController.PowerLine(System.Nullable{System.Guid},System.Nullable{System.DateTime},System.Boolean)">
             <summary>
             Get power data for a place by date
             </summary>
             <param name="id">Place id</param>
             <param name="date"></param>
+            <param name="byPhase">Split a single three-phase grid meter into A, B and C.</param>
             <returns></returns>
         </member>
-        <member name="M:IAMMETER.Local.Web.Controllers.PlaceController.EnergyColumn(System.Nullable{System.Guid},System.String)">
+        <member name="M:IAMMETER.Local.Web.Controllers.PlaceController.EnergyColumn(System.Nullable{System.Guid},System.String,System.Boolean)">
             <summary>
             Get energy data for a place by time
             </summary>
             <param name="id">Place id</param>
             <param name="time">format: yyyy or yyyy-MM or yyyy-MM-dd or empty(all)</param>
+            <param name="byPhase">Split a single three-phase grid meter into A, B and C.</param>
             <returns></returns>
         </member>
         <member name="M:IAMMETER.Local.Web.Controllers.PlaceController.HistoryDataForTable(System.Nullable{System.Guid},System.Nullable{System.Guid},System.Nullable{System.DateTime},System.Nullable{System.DateTime},System.Int32,System.Int32,System.Int32)">
@@ -250,13 +252,34 @@
             为了兼容设备使用这个controller
             </summary>
         </member>
+        <member name="M:IAMMETER.Local.Web.Controllers.SensorController.#ctor(IAMMETER.Local.BLL.MeterRepository,IAMMETER.Local.Web.MeterCsvWriter,MQTTnet.Server.IMqttServer,IAMMETER.Local.Web.SecurityProtection)">
+            <summary>
+            为了兼容设备使用这个controller
+            </summary>
+        </member>
+        <member name="M:IAMMETER.Local.Web.Controllers.SensorController.UploadHistory(IAMMETER.Local.DTO.Place.UploadHistoryDTO,IAMMETER.Local.BLL.MeterHistoryService,System.Threading.CancellationToken)">
+             <summary>Import up to 2,000 historical readings for one owned meter.</summary>
+             <remarks>
+             Requires a regular user Token. Use whole seconds with Z or an explicit UTC offset.
+             Supply data for single phase or datas for phases A, B and C. Each row is
+             [V, A, W, import kWh, export kWh, optional Hz, optional power factor] before CT scaling.
+             Identical readings are skipped. Conflicts roll back the entire request.
+
+                 {
+                   "sn": "VM000001",
+                   "records": [
+                     { "time": "2025-01-01T00:00:00Z", "data": [230, 1, 230, 100, 0] }
+                   ]
+                 }
+             </remarks>
+        </member>
         <member name="M:IAMMETER.Local.Web.Controllers.SensorController.UploadSensor(IAMMETER.Local.DTO.Place.UploadDataDTO)">
             <summary>
             Upload meter data
             </summary>
             /// <remarks>
             Sample request:
-            
+
                 Single phase:
                 {
                     "sn": "1234",
@@ -267,22 +290,19 @@
                     "sn": "1234",
                     "datas": [[11,21,31,41,51],[12,22,32,42,52],[13,23,33,43,53]]
                 }
-                
+
             </remarks>
             <param name="dto"></param>
             <returns></returns>
-        </member>
-        <member name="M:IAMMETER.Local.Web.Controllers.SensorController.SaveDataToCSV(IAMMETER.Local.DTO.Place.UploadDataDTO)">
-            <summary>
-            如果指定目录存在的话，将数据保存到CSV文件中
-            </summary>
-            <param name="dto"></param>
         </member>
         <member name="M:IAMMETER.Local.Web.Controllers.UserController.Login(IAMMETER.Local.DTO.User.UserLoginDTO)">
             <summary>
             User login to get token.
             </summary>
             <returns></returns>
+        </member>
+        <member name="M:IAMMETER.Local.Web.Controllers.UserController.RealtimeTicket(IAMMETER.Local.Web.RealtimeTickets)">
+            <summary>Issue a one-time ticket for a browser realtime transport.</summary>
         </member>
         <member name="M:IAMMETER.Local.Web.Controllers.UserController.Password(IAMMETER.Local.DTO.User.UserPasswordDTO)">
             <summary>
